@@ -86,4 +86,4 @@
 
 ## 글 작성
 
-<img width="1440" height="2680" alt="image" src="https://github.com/user-attachments/assets/30a2136c-99ca-4268-8270-f61dcb64bfa7" />
+<img width="1440" alt="image" src="https://github.com/user-attachments/assets/30a2136c-99ca-4268-8270-f61dcb64bfa7" />
