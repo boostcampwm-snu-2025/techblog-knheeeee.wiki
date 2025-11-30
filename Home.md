@@ -48,5 +48,6 @@
 - AI에게 개요, 교정, 요약을 자주 부탁하는데, 매번 복사, 붙여넣기를 해야 함
 - Excalidraw diagram 작업을 외부 사이트에서 해야 함
 - 통계 기능이 부실하여 방문자 추이나 unique visitor, referrer 파악이 불가능함
+- 글의 Tag를 관리하기가 힘들어서, 비슷하지만 다른 태그가 많이 생성됨 (e.g. Frontend, frontend, FE ...)
 
 
