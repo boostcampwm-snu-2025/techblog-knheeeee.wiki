@@ -12,4 +12,3 @@
     - [DB](https://supabase.com/docs/guides/database/overview)
     - [storage](https://supabase.com/docs/guides/storage)
 - vercel (deploy)
-- [Excalidraw](https://docs.excalidraw.com/)
