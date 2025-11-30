@@ -72,7 +72,6 @@
 2. 중복을 없앤 정확한 통계 제공
 
 - view를 계산할 때, unique visit을 기준으로 산정
-- 작성자 계정으로 로그인시, 날짜별 조회수 추이, referrer 통계를 그래프로 확인 가능
 
 
 # 🎨 Sketch
@@ -85,3 +84,6 @@
 
 <img width="1440" alt="post detail" src="https://github.com/user-attachments/assets/fbc243a9-653c-419d-8c55-330e87de5935" />
 
+## 글 작성
+
+<img width="1440" height="2680" alt="image" src="https://github.com/user-attachments/assets/30a2136c-99ca-4268-8270-f61dcb64bfa7" />
