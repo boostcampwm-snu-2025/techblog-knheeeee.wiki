@@ -81,3 +81,7 @@
 
 <img width="1440" alt="home" src="https://github.com/user-attachments/assets/4d9b169e-adf5-490a-851a-e462110779ea" />
 
+## 글 상세보기
+
+<img width="1440" alt="post detail" src="https://github.com/user-attachments/assets/fbc243a9-653c-419d-8c55-330e87de5935" />
+
