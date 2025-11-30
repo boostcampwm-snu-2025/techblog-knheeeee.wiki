@@ -73,3 +73,11 @@
 
 - view를 계산할 때, unique visit을 기준으로 산정
 - 작성자 계정으로 로그인시, 날짜별 조회수 추이, referrer 통계를 그래프로 확인 가능
+
+
+# 🎨 Sketch
+
+## 홈 화면
+
+<img width="1440" alt="home" src="https://github.com/user-attachments/assets/4d9b169e-adf5-490a-851a-e462110779ea" />
+
